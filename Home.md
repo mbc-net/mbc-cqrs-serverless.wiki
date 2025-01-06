@@ -12,3 +12,4 @@ This Wiki contains draft documents.  For the [official documentation](https://mb
 
 # Naming Rule
 * [[Naming Rule (ja)|Naming Rule-ja]]
+* [[Naming Rule (en) |Naming Rule]]
